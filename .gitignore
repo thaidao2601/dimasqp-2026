@@ -1,0 +1,39 @@
+# Official datasets, per-review predictions and experiment output
+/data/raw/
+/data/processed/
+/outputs/
+*.jsonl
+examples_dev.json
+*.zip
+
+# Local model weights and optimizer state
+*.safetensors
+*.pt
+*.pth
+pytorch_model*.bin
+
+# Kaggle credentials and local configuration
+kaggle.json
+.kaggle/
+.env
+.env.*
+!.env.example
+
+# Python, Jupyter and slide-build dependencies
+/.venv/
+/.cache/
+/.build/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+
+# Temporary slide exports, Office lock files and OS metadata
+/.chart-data-*/
+~$*
+Thumbs.db
+.DS_Store
+
+# Local instructions for the initial GitHub handoff
+/HUONG_DAN_COMMIT.txt
