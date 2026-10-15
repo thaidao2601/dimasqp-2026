@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/DimABSA/DimABSA2026",
+  "commit": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+  "downloaded_utc": "2026-10-29T16:23:34.1122785Z",
+  "purpose": "Train/dev audit for proposed baseline and improved pipelines",
+  "files": [
+    {
+      "file": "eng_laptop_train_alltasks.jsonl",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_3/eng/eng_laptop_train_alltasks.jsonl",
+      "sha256": "8CAC1811B543999206F0F69C2AD6BF387BDE12BBDC237946ACE66C8F6BE7D221",
+      "bytes": 1127767
+    },
+    {
+      "file": "eng_laptop_dev_task3.jsonl",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_3/eng/eng_laptop_dev_task3.jsonl",
+      "sha256": "C3A622060EBA7B770A70BDF789C1EC5FDDF5EC780877B88C5E8BFCA5A3F87AB9",
+      "bytes": 56045
+    },
+    {
+      "file": "eng_restaurant_train_alltasks.jsonl",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_3/eng/eng_restaurant_train_alltasks.jsonl",
+      "sha256": "BEBAB04E593F3F6AFE76F144B897C85BCC2EB9749BFBFA1E0080E7D4E2D3985C",
+      "bytes": 648560
+    },
+    {
+      "file": "eng_restaurant_dev_task3.jsonl",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_3/eng/eng_restaurant_dev_task3.jsonl",
+      "sha256": "656022E2D83EC0D758765881CDFA38B409077C6137F4DF743165C72EB08E4A9C",
+      "bytes": 63330
+    }
+  ]
+}

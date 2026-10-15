@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/DimABSA/DimABSA2026",
+  "commit": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+  "source_directory": "task-dataset/track_a/subtask_3/eng",
+  "files": {
+    "laptop": {"file": "eng_laptop_test_task3.jsonl", "reviews": 1000, "gold_tuples": 1975, "sha256": "600aeba51fb53f6bbae7f669f03796999b4609cb5eaddfef171ce390d2ff8786"},
+    "restaurant": {"file": "eng_restaurant_test_task3.jsonl", "reviews": 1000, "gold_tuples": 2129, "sha256": "a24cd3d6b8b2dd3bcebf5016f2e8bb90736fe2e89671aced73229062ca516f79"}
+  }
+}
