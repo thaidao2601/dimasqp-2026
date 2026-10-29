@@ -1,0 +1,44 @@
+{
+  "B": {
+    "laptop": {
+      "cF1": 0.18626176567354363,
+      "cPrecision": 0.26577702236458856,
+      "cRecall": 0.14336867767932063,
+      "categorical_F1": 0.21721311475409835,
+      "matched_tuples": 53,
+      "gold_tuples": 317,
+      "predicted_tuples": 171,
+      "MAE_V_matched": 1.2647169811320755,
+      "MAE_A_matched": 0.7933962264150944
+    },
+    "macro_cF1": 0.18626176567354363
+  },
+  "I": {
+    "laptop": {
+      "cF1": 0.19858214383439182,
+      "cPrecision": 0.2833569771672023,
+      "cRecall": 0.15285187096401137,
+      "categorical_F1": 0.21721311475409835,
+      "matched_tuples": 53,
+      "gold_tuples": 317,
+      "predicted_tuples": 171,
+      "MAE_V_matched": 0.6941509433962264,
+      "MAE_A_matched": 0.5835849056603774
+    },
+    "macro_cF1": 0.19858214383439182
+  },
+  "MeanVA": {
+    "laptop": {
+      "cF1": 0.18363412160302336,
+      "cPrecision": 0.2620276355037292,
+      "cRecall": 0.1413461377638413,
+      "categorical_F1": 0.21721311475409835,
+      "matched_tuples": 53,
+      "gold_tuples": 317,
+      "predicted_tuples": 171,
+      "MAE_V_matched": 1.488679245283019,
+      "MAE_A_matched": 0.7052830188679245
+    },
+    "macro_cF1": 0.18363412160302336
+  }
+}
