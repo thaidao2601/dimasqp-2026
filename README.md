@@ -2,7 +2,7 @@
 
 Đồ án SemEval-2026 Task 3, Track A, Subtask 3 trên đánh giá Laptop và Restaurant tiếng Anh. **B** dùng FLAN‑T5-base sinh bộ rồi dùng BM25 sửa Attribute. **I** nhận đúng các bộ đó và dùng một đầu hồi quy để dự đoán lại Valence và Arousal. Nhóm đánh giá bốn cấu hình trên 400 câu dev và 2.000 câu test. [Tổng quan bài toán](docs/task_overview.md) · [Đề bài chính thức](https://github.com/DimABSA/DimABSA2026#track-a-dimabsa)
 
-**Nhóm 13** gồm Đào Quang Thái, Nguyễn Quang Huy và Hoàng Đường Anh Tú. [Báo cáo cuối kỳ (Word)](reports/final/bao_cao_cuoi_ky_nhom_13.docx) · [Slide trình bày (PowerPoint)](slides/final/trinh_bay_cuoi_ky_nhom_13.pptx)
+**Nhóm 13** gồm Đào Quang Thái, Nguyễn Quang Huy và Hoàng Đường Anh Tú. [Báo cáo cuối kỳ (Word)](reports/final/group_13_dimasqp_final_report.docx) · [Slide trình bày (PowerPoint)](slides/final/group_13_dimasqp_final_slides.pptx)
 
 ## Kết quả trên test
 
