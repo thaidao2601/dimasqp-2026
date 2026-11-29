@@ -23,7 +23,7 @@ const sections=[
   {first:3,last:5,title:'Bài toán và dữ liệu',detail:'Bộ bốn cảm xúc, hai miền Laptop và Restaurant, cách tính cF1.'},
   {first:6,last:10,title:'Phương pháp và thí nghiệm',detail:'Từ FLAN-T5 đến hệ B dùng BM25 và hệ I dự đoán lại Valence và Arousal.'},
   {first:11,last:15,title:'Kết quả thực nghiệm',detail:'So sánh học riêng và học chung trên dev, test và đối chiếu với các đội SemEval.'},
-  {first:16,last:18,title:'Thảo luận và kết luận',detail:'Các hướng đã khảo sát thêm, đóng góp của nhóm và kết luận nghiên cứu.'}
+  {first:16,last:20,title:'Thảo luận và kết luận',detail:'Các hướng đã khảo sát, đóng góp của nhóm, hướng phát triển và trao đổi.'}
 ];
 const nf='Calibri';
 function label(s,name,txt,x,y,w,h,size=27,opts={}) {
@@ -206,9 +206,18 @@ notes(p,'Có 1.000 câu mỗi miền, tổng cộng 4.104 bộ chuẩn. Chấm l
 }
 {
 const p=titledSlide(15,'Đối chiếu với cuộc thi trên test');
-table(p,[['Hệ thống · cF1 test, thang 100','Laptop','Restaurant'],['Baseline BTC · Qwen-3 14B','15,29','26,73'],['Baseline BTC · Kimi-K2 Thinking','27,95','37,46'],['Nhóm 13 · I chung','27,00','55,61'],['TeamLasse','30,49','59,37'],['PALI','37,93','63,95'],['nchellwig','40,06','64,03'],['Takoyaki','42,27','65,14']],[666,201,213],{y:194,h:306,size:22,accent:[3],numeric:[1,2]});
-caption(p,'So với Kimi-K2 Thinking, I chung thấp hơn 0,95 điểm ở Laptop và cao hơn 18,15 điểm ở Restaurant.',511);
-notes(p,'Sáu dòng tham chiếu lấy từ bảng 8 của bài tổng kết SemEval, Track A, Subtask 3. Bảng gốc đặt eng-rest trước eng-lap. Trên cả hai miền, nhóm vượt baseline Qwen-3 14B và còn cách Takoyaki lần lượt 15,27 và 9,53 điểm. Đây là đối chiếu sau cuộc thi trên cùng bộ test.',['https://aclanthology.org/2026.semeval-1.452.pdf#page=22','https://aclanthology.org/2026.semeval-1.273/','https://aclanthology.org/2026.semeval-1.6/']);
+table(p,[
+  ['Hệ thống','Quy mô tham số (tỷ)','cF1 Laptop','cF1 Restaurant'],
+  ['Baseline BTC · Qwen3-14B','14','15,29','26,73'],
+  ['Baseline BTC · Kimi-K2 Thinking','1.000 tổng, 32 kích hoạt/token','27,95','37,46'],
+  ['Nhóm 13 · I chung','0,248 (gồm đầu VA)','27,00','55,61'],
+  ['TeamLasse','32 (bộ sinh) + XLM-R-large','30,49','59,37'],
+  ['PALI','32 (Qwen3)','37,93','63,95'],
+  ['nchellwig','27 (Gemma 3)','40,06','64,03'],
+  ['Takoyaki','Gemini 3.0 Pro, chưa rõ quy mô','42,27','65,14']
+],[350,372,160,198],{y:190,h:304,size:21,accent:[3],numeric:[2,3]});
+caption(p,'I chung dùng khoảng 1/56 số tham số của Qwen3-14B và đạt cF1 cao hơn ở cả hai miền.',507);
+notes(p,'cF1 trên thang 100. Quy mô của các đội theo mô hình công bố, gồm trọng số nền kể cả khi dùng LoRA. TeamLasse có thêm XLM-RoBERTa-large cho VA. Bài Takoyaki nêu tên mô hình và không nêu số tham số. Với I chung, đếm trên checkpoint được 247.577.856 tham số FLAN-T5 và 212.354 tham số đầu VA, tổng 247.790.210. BM25 dùng chỉ mục theo miền. So với Kimi, I chung thấp hơn 0,95 điểm ở Laptop và cao hơn 18,15 ở Restaurant. Khoảng cách tới Takoyaki lần lượt là 15,27 và 9,53 điểm. Tỷ lệ 56 lần chỉ mô tả quy mô tham số.',['https://aclanthology.org/2026.semeval-1.452.pdf#page=22','https://huggingface.co/moonshotai/Kimi-K2-Thinking','https://aclanthology.org/2026.semeval-1.273/','https://aclanthology.org/2026.semeval-1.93/','https://aclanthology.org/2026.semeval-1.6/','https://aclanthology.org/2026.semeval-1.219/']);
 }
 {
 const p=titledSlide(16,'Các hướng đã khảo sát thêm');
@@ -226,9 +235,24 @@ notes(p,'Phụ lục A của báo cáo trình bày phần đóng góp của từ
 {
 const p=titledSlide(18,'Kết luận từ dev và test');
 textPair(p,1,'BM25 giúp khôi phục các bộ bị sai Attribute','Trên dev, với bộ sinh học riêng, số bộ A/C/O khớp tăng từ 92 lên 100 ở Laptop và từ 276 lên 282 ở Restaurant.',100,177);
-textPair(p,2,'Đầu VA cải thiện cF1 trên cả hai tập','So với B chung, I chung tăng 0,99 điểm micro trên dev và 0,71 điểm trên test khi giữ nguyên A/C/O.',100,309);
+textPair(p,2,'Đầu VA chỉ thêm 0,086% tham số so với B chung','Học thêm 212.354 tham số giúp tăng 0,99 điểm cF1 micro trên dev và 0,71 điểm trên test, với cùng các bộ A/C/O.',100,309);
 textPair(p,3,'Học chung giúp Laptop trên cả dev và test','I chung hơn I riêng 1,69 điểm ở Laptop test. Ở Restaurant, chênh lệch đổi từ −0,39 trên dev sang +0,57 trên test, với cả hai khoảng 95% đều chứa 0.',100,438);
 notes(p,'Trên test, I chung hơn I riêng 0,98 điểm micro, khoảng bootstrap ghép cặp 95% từ +0,19 đến +1,78. Khoảng theo miền là [+0,59; +2,81] ở Laptop và [−0,58; +1,72] ở Restaurant. Đây là biến thiên theo câu tại một seed huấn luyện. Phép đo riêng đóng góp BM25 được thực hiện trên dev.',[devSummary,'notebooks/05_final_test.ipynb']);
+}
+{
+const p=titledSlide(19,'Hướng phát triển cho tìm bộ và dự đoán VA');
+textPair(p,1,'Pre · Tìm thêm cặp Aspect–Opinion','Đưa ví dụ cùng miền do BM25 chọn từ tập train vào prompt. Đo recall A/O trên các câu Laptop có nhiều bộ.',100,177);
+textPair(p,2,'In · Dự đoán Valence và Arousal theo từng Opinion','Bổ sung ngữ cảnh quanh Opinion vào đầu hồi quy, chẳng hạn “not very good”. So MAE của V và A trên cùng các bộ khớp.',100,307);
+textPair(p,3,'Post · Lọc các bộ bổ sung','Dùng bộ lọc để chọn ứng viên trước khi ghép vào B. Đếm số bộ đúng thêm, số bộ sai thêm và so F1 A/C/O trên dev.',100,443);
+notes(p,'Đây là ba thí nghiệm đề xuất. Pre thay đổi prompt trước khi sinh. In thay đổi đặc trưng khi học đầu VA của I, giữ cố định danh sách bộ để đo tác động riêng. Post kiểm tra ứng viên từ bộ trích cụm từ sau bước sinh. So bộ lọc với ghép toàn bộ ứng viên và với B gốc. Chọn phương án trên dev, lặp qua nhiều seed, ghi thời gian mỗi câu và VRAM trên cùng GPU.',['docs/research_history.md','reports/experiments/laptop_dev_ablation.md']);
+}
+{
+const p=s(20);
+label(p,'closing-title','Cảm ơn thầy cô và các bạn',100,208,1080,94,55,{light:true,color:N,align:'center'});
+label(p,'closing-invitation','Nhóm 13 xin lắng nghe câu hỏi và góp ý.',120,316,1040,60,31,{align:'center'});
+linkLabel(p,'closing-repository','github.com/thaidao2601/dimasqp-2026',projectRepo,250,424,780,47,25,'center');
+label(p,'page-number','20',1146,599,54,35,20,{align:'right',color:G});
+notes(p,'Mời thầy cô và các bạn trao đổi. Kho mã chứa notebook, số liệu dev và test của nhóm.',[projectRepo]);
 }
 const target=path.resolve(process.argv[2] || path.join(root,'slides/final/group_13_dimasqp_final_slides.pptx'));
 await fs.mkdir(path.dirname(target),{recursive:true});
