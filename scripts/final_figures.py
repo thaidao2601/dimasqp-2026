@@ -1,4 +1,4 @@
-"""Redraw the final report figures from the verified joint dev archive (Python + Pillow).
+"""Redraw the final report figures from the joint dev run (Python + Pillow).
 
 Run: python scripts/final_figures.py
 PNG figures are written to reports/final/figures. Fonts can be changed with FIGURE_FONT_DIR.
@@ -95,8 +95,11 @@ def intervals(scores):
 
 if __name__=="__main__":
     OUT.mkdir(parents=True,exist_ok=True)
-    with zipfile.ZipFile(ARCHIVE) as z:
-        scores=json.loads(z.read("metrics.json"))["scores"]
+    if ARCHIVE.is_file():
+        with zipfile.ZipFile(ARCHIVE) as z:
+            scores=json.loads(z.read("metrics.json"))["scores"]
+    else:
+        scores=json.loads((OUT.parent / "dev_metrics.json").read_text(encoding="utf-8"))["scores"]
     flow()
     domain_chart(scores)
     intervals(scores)

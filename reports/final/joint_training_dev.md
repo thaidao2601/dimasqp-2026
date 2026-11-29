@@ -1,10 +1,10 @@
 # Huấn luyện riêng và chung trên Laptop và Restaurant
 
-Trên dev tiếng Anh của DimASQP, **I chung đạt 53,50 cF1 trên 400 câu**, cao hơn I riêng 0,64 điểm. Laptop đóng góp phần tăng chính. Trên Restaurant, I riêng có điểm cao nhất trong bốn cấu hình. [Gói kết quả Kaggle, gồm dự đoán, log chấm và `metrics.json`](../../outputs/experiments/joint_training/runs/joint_full_plain_seed42/comparison/dev_results.zip)
+Trên dev tiếng Anh của DimASQP, **I chung đạt 53,50 cF1 trên 400 câu**, cao hơn I riêng 0,64 điểm. Laptop đóng góp phần tăng chính. Trên Restaurant, I riêng có điểm cao nhất trong bốn cấu hình. [Điểm từng miền, số bộ khớp và khoảng tin cậy](dev_metrics.json)
 
 ## Bốn cấu hình trên cùng 400 câu
 
-**B** dùng FLAN‑T5-base sinh bộ rồi dùng BM25 để xét lại Attribute với các câu train cùng miền. **I** dùng đúng các bộ của B và học lại hai giá trị Valence, Arousal bằng một đầu hồi quy. Khi huấn luyện riêng, mỗi miền có một checkpoint và một đầu VA. Khi huấn luyện chung, hai miền dùng cùng một checkpoint và một đầu VA. FLAN‑T5 học trên 2.284 câu Laptop và 1.448 câu Restaurant sau bước lọc. [Notebook 04](../../notebooks/04_joint_training_dev.ipynb) · [Checkpoint chung và thông tin chọn checkpoint](../../outputs/experiments/joint_training/runs/joint_full_plain_seed42/baseline/)
+**B** dùng FLAN‑T5-base sinh bộ rồi dùng BM25 để xét lại Attribute với các câu train cùng miền. **I** dùng đúng các bộ của B và học lại hai giá trị Valence, Arousal bằng một đầu hồi quy. Khi huấn luyện riêng, mỗi miền có một checkpoint và một đầu VA. Khi huấn luyện chung, hai miền dùng cùng một checkpoint và một đầu VA. FLAN‑T5 học trên 2.284 câu Laptop và 1.448 câu Restaurant sau bước lọc. [Notebook 04](../../notebooks/04_joint_training_dev.ipynb) · Checkpoint chung và thông tin chọn checkpoint (`outputs/experiments/joint_training/runs/joint_full_plain_seed42/baseline/`)
 
 | Dev | B riêng | B chung | ΔB chung − riêng | I riêng | I chung | ΔI chung − riêng |
 |---|---:|---:|---:|---:|---:|---:|

@@ -1,0 +1,11 @@
+﻿system,laptop_cF1_100,restaurant_cF1_100,micro_cF1_100,macro_cF1_100,source
+B riêng,24.803488959155693,53.69913787958544,40.14345011417858,39.25131341937057,Notebook 05
+I riêng,25.30829598154186,55.04451486555002,41.09449423699751,40.176405423545944,Notebook 05
+B chung,26.70650276224025,54.5245313764375,41.36009454604343,40.61551706933888,Notebook 05
+I chung,26.99692382020567,55.61497784047297,42.07194179059479,41.30595083033932,Notebook 05
+Qwen-3 14B (baseline BTC),15.29,26.73,,,https://aclanthology.org/2026.semeval-1.452.pdf#page=22
+Kimi-K2 Thinking (baseline BTC),27.95,37.46,,,https://aclanthology.org/2026.semeval-1.452.pdf#page=22
+TeamLasse,30.49,59.37,,,https://aclanthology.org/2026.semeval-1.452.pdf#page=22
+PALI,37.93,63.95,,,https://aclanthology.org/2026.semeval-1.452.pdf#page=22
+nchellwig,40.06,64.03,,,https://aclanthology.org/2026.semeval-1.452.pdf#page=22
+Takoyaki,42.27,65.14,,,https://aclanthology.org/2026.semeval-1.452.pdf#page=22

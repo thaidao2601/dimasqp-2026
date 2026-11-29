@@ -1,0 +1,153 @@
+{
+  "split": "test",
+  "reviews": {
+    "laptop": 1000,
+    "restaurant": 1000
+  },
+  "scores": {
+    "laptop": {
+      "b_single": {
+        "cF1": 0.24803488959155695,
+        "cPrecision": 0.29638511085606173,
+        "cRecall": 0.2132472114058044,
+        "categorical_F1": 0.27208480565371024,
+        "matched_tuples": 462,
+        "gold_tuples": 1975,
+        "predicted_tuples": 1421,
+        "MAE_V_matched": 0.5987662337662337,
+        "MAE_A_matched": 0.7377489177489177
+      },
+      "i_single": {
+        "cF1": 0.2530829598154186,
+        "cPrecision": 0.30241721728823423,
+        "cRecall": 0.2175872738058637,
+        "categorical_F1": 0.27208480565371024,
+        "matched_tuples": 462,
+        "gold_tuples": 1975,
+        "predicted_tuples": 1421,
+        "MAE_V_matched": 0.5178571428571429,
+        "MAE_A_matched": 0.5375974025974026
+      },
+      "b_joint": {
+        "cF1": 0.26706502762240253,
+        "cPrecision": 0.314787987884825,
+        "cRecall": 0.2319070999354027,
+        "categorical_F1": 0.2909620991253644,
+        "matched_tuples": 499,
+        "gold_tuples": 1975,
+        "predicted_tuples": 1455,
+        "MAE_V_matched": 0.5877354709418837,
+        "MAE_A_matched": 0.6621643286573147
+      },
+      "i_joint": {
+        "cF1": 0.2699692382020567,
+        "cPrecision": 0.31821116392888465,
+        "cRecall": 0.23442898405900112,
+        "categorical_F1": 0.2909620991253644,
+        "matched_tuples": 499,
+        "gold_tuples": 1975,
+        "predicted_tuples": 1455,
+        "MAE_V_matched": 0.5282565130260521,
+        "MAE_A_matched": 0.5547094188376753
+      }
+    },
+    "restaurant": {
+      "b_single": {
+        "cF1": 0.5369913787958545,
+        "cPrecision": 0.6020005451319921,
+        "cRecall": 0.48465426695924585,
+        "categorical_F1": 0.595888628675514,
+        "matched_tuples": 1145,
+        "gold_tuples": 2129,
+        "predicted_tuples": 1714,
+        "MAE_V_matched": 0.7128995633187774,
+        "MAE_A_matched": 0.7957117903930131
+      },
+      "i_single": {
+        "cF1": 0.5504451486555002,
+        "cPrecision": 0.6170830531747629,
+        "cRecall": 0.4967967840026038,
+        "categorical_F1": 0.595888628675514,
+        "matched_tuples": 1145,
+        "gold_tuples": 2129,
+        "predicted_tuples": 1714,
+        "MAE_V_matched": 0.5279213973799126,
+        "MAE_A_matched": 0.623004366812227
+      },
+      "b_joint": {
+        "cF1": 0.545245313764375,
+        "cPrecision": 0.6162660177478934,
+        "cRecall": 0.48890244432888297,
+        "categorical_F1": 0.6008381351492929,
+        "matched_tuples": 1147,
+        "gold_tuples": 2129,
+        "predicted_tuples": 1689,
+        "MAE_V_matched": 0.6472449869224063,
+        "MAE_A_matched": 0.7493112467306016
+      },
+      "i_joint": {
+        "cF1": 0.5561497784047297,
+        "cPrecision": 0.628590838942942,
+        "cRecall": 0.49868009721682904,
+        "categorical_F1": 0.6008381351492929,
+        "matched_tuples": 1147,
+        "gold_tuples": 2129,
+        "predicted_tuples": 1689,
+        "MAE_V_matched": 0.5108282476024412,
+        "MAE_A_matched": 0.6132519616390584
+      }
+    },
+    "micro": {
+      "b_single": {
+        "cF1": 0.4014345011417858,
+        "cPrecision": 0.46347437859097085,
+        "cRecall": 0.35404292809032495,
+        "categorical_F1": 0.4439839756872496,
+        "matched_tuples": 1607,
+        "gold_tuples": 4104,
+        "predicted_tuples": 3135,
+        "MAE_V_matched": 0.6800871188550094,
+        "MAE_A_matched": 0.7790479153702552
+      },
+      "i_single": {
+        "cF1": 0.41094494236997514,
+        "cPrecision": 0.4744546152816986,
+        "cRecall": 0.36243060889574197,
+        "categorical_F1": 0.4439839756872496,
+        "matched_tuples": 1607,
+        "gold_tuples": 4104,
+        "predicted_tuples": 3135,
+        "MAE_V_matched": 0.5250280024891101,
+        "MAE_A_matched": 0.5984505289359054
+      },
+      "b_joint": {
+        "cF1": 0.4136009454604343,
+        "cPrecision": 0.4767461279734777,
+        "cRecall": 0.3652265658744186,
+        "categorical_F1": 0.4541942604856512,
+        "matched_tuples": 1646,
+        "gold_tuples": 4104,
+        "predicted_tuples": 3144,
+        "MAE_V_matched": 0.6292041312272175,
+        "MAE_A_matched": 0.7228918590522478
+      },
+      "i_joint": {
+        "cF1": 0.4207194179059479,
+        "cPrecision": 0.4849513901053292,
+        "cRecall": 0.3715124684432639,
+        "categorical_F1": 0.4541942604856512,
+        "matched_tuples": 1646,
+        "gold_tuples": 4104,
+        "predicted_tuples": 3144,
+        "MAE_V_matched": 0.5161117861482382,
+        "MAE_A_matched": 0.5955042527339004
+      }
+    }
+  },
+  "macro_cF1": {
+    "b_single": 0.3925131341937057,
+    "i_single": 0.4017640542354594,
+    "b_joint": 0.4061551706933888,
+    "i_joint": 0.4130595083033932
+  }
+}
